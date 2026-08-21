@@ -1,0 +1,6 @@
+{
+  "name": "Onyx",
+  "description": "A premium, text-first social networking application inspired by modern minimalism with pure black surfaces, blue actions, and Supabase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
